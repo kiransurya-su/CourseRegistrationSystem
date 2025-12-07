@@ -1,0 +1,111 @@
+/* ===== Global Styling ===== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #0a0f2c, #1b2a49, #162447);
+    color: #eaeaea;
+    text-align: center;
+}
+
+/* ===== Page Heading ===== */
+h1 {
+    margin-top: 40px;
+    font-size: 38px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #4da8da;
+    text-shadow: 0px 0px 12px rgba(77, 168, 218, 0.7);
+}
+
+/* ===== Buttons ===== */
+button {
+    margin: 12px;
+    padding: 12px 28px;
+    border: none;
+    outline: none;
+    background: #4da8da;
+    color: #0a0f2c;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #57c3ff;
+    transform: scale(1.09);
+    box-shadow: 0px 0px 14px rgba(87, 195, 255, 0.8);
+}
+
+/* ===== Table Styling ===== */
+table {
+    margin: 40px auto;
+    border-collapse: collapse;
+    width: 85%;
+    max-width: 900px;
+    background: rgba(255,255,255,0.07);
+    backdrop-filter: blur(8px);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 15px;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+th {
+    background: rgba(77, 168, 218, 0.2);
+    color: #4da8da;
+    font-size: 18px;
+}
+
+tr:hover {
+    background: rgba(77,168,218,0.10);
+    transition: 0.3s ease;
+}
+
+/* ===== Form Styling ===== */
+form {
+    margin-top: 40px;
+    background: rgba(255,255,255,0.07);
+    padding: 32px;
+    border-radius: 12px;
+    width: 50%;
+    max-width: 450px;
+    margin-left: auto;
+    margin-right: auto;
+    backdrop-filter: blur(9px);
+}
+
+form input, 
+form select {
+    width: 90%;
+    padding: 12px;
+    margin: 12px 0;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    background: rgba(0, 0, 0, 0.3); /* darker background for visibility */
+    color: #eaf6ff;               /* brighter text for clarity */
+    font-size: 16px;
+}
+
+
+/* Dropdown options color */
+form select option {
+    background: #1b2a49;   /* solid dark blue */
+    color: #ffffff;        /* white text */
+}
+
+form button {
+    width: 95%;
+    margin-top: 15px;
+    background: #4da8da;
+}
+
+form button:hover {
+    background: #57c3ff;
+}
